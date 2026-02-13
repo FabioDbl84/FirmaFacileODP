@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk;Microsoft.NET.Sdk.Publish">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Firma Facile ODP Servizi</AssemblyName>
+    <RootNamespace>FirmaFacileODPServizi</RootNamespace>
+    <AssemblyTitle>Firma Facile ODP Servizi</AssemblyTitle>
+    <Product>Firma Facile ODP Servizi</Product>
+    <Company>ODP Servizi</Company>
+    <Copyright>Copyright © ODP Servizi 2025</Copyright>
+    <ApplicationIcon>icoFirmaFacile.ico</ApplicationIcon>
+    <BaseOutputPath>C:\Users\Fabio\Documents\Pubblicazioni</BaseOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="icoFirmaFacile.ico" />
+  </ItemGroup>
+
+</Project>
