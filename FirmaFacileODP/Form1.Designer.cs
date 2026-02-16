@@ -1,4 +1,4 @@
-﻿namespace AppC
+namespace FirmaFacileODP
 {
     partial class Form1
     {

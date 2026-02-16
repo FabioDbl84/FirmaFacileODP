@@ -136,3 +136,10 @@ $RECYCLE.BIN/
 
 # Windows shortcuts
 *.lnk
+
+# Published files and releases
+publish/
+publish-standalone/
+release-*/
+*.zip
+
